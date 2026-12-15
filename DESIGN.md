@@ -5,20 +5,21 @@ description: Editorial "working paper" system for an early-career researcher in 
 # Values below are the SHIPPED tokens (src/styles.css). Proposed changes are listed in the
 # "Status" table in the body, never in this frontmatter.
 colors:
-  paper: "#f5f0e9"
-  paper-2: "#e8dfc8"
-  card: "#fbf8ef"
-  ink: "#1f1a15"
-  ink-2: "#3b342b"
-  muted: "#5a5044"
-  clay: "#9e2f1f"
-  clay-soft: "#b23a26"
-  ledger: "#2b4a6f"
+  paper: "#f4f1ea"
+  paper-2: "#e9e4d8"
+  card: "#faf8f3"
+  ink: "#1a1d1f"
+  ink-2: "#3d4245"
+  muted: "#565b5e"
+  clay: "#1f5f5b"
+  clay-soft: "#287570"
+  ledger: "#8a5a22"
+  ochre: "#b0763a"
   rule: "rgba(28, 26, 22, 0.14)"
-  rule-strong: "#877d6b"
-  on-ink-accent: "#e08f72"
-  on-ink-body: "#cfc6b5"
-  on-ink-muted: "#b4aa97"
+  rule-strong: "#7d7466"
+  on-ink-accent: "#e3b877"
+  on-ink-body: "#c9d6d3"
+  on-ink-muted: "#a9bfbb"
   on-ink-strong: "#e7e0d2"
   on-ink-meta: "#c9bfae"
 typography:
@@ -129,7 +130,24 @@ over shadows), Al Jazeera (accent as marker with one meaning; flat, ruled surfac
 | Paper cards ≤320px | `minmax(0,1fr)` columns, wrapping DOI button (no sideways scroll) | n/a (shipped 2026-12-15) |
 
 ## 2. Color palette & roles
-Palette "Register and ruled ink" (2026-12-15): warm register paper (Munsell 10YR 9.5/1 = #f5f0e9, the soil-colour notation used in archaeology and anthropology) with the red and blue ruling of ledger books. Chosen from the report "Portfolio colours for social researcher"; ledger blue replaced sage so clay and the secondary stay distinct for red-blind readers.
+**Current palette, "Ivory and deep teal" (owner choice, 2026-12-15).** Supersedes the register and mirror colours below, which are kept as history. Token names stay the same so components need no change: `clay` now holds the teal accent and `ledger` the dark ochre.
+
+| Token | Hex | Role | Contrast |
+|---|---|---|---|
+| paper | #f4f1ea | ivory canvas (mirror layer now ivory: #f8f6f0 / #f4f1ea / #ebe6db) | n/a |
+| paper-2 | #e9e4d8 | alternate band | muted 5.42:1, teal 5.82:1 |
+| card | #faf8f3 | glass cards | muted 6.48:1 |
+| ink | #1a1d1f | text, primary button | 15.0:1 on paper |
+| ink-2 | #3d4245 | body on cards | 8.02:1 on paper-2 |
+| muted | #565b5e | metadata, intros | 6.10:1 on paper |
+| clay (teal) | #1f5f5b | title second line, links, focus, governance badge | 6.54:1; paper on teal 6.54:1 |
+| clay-soft | #287570 | hover fill | paper on it 4.81:1 |
+| ledger (dark ochre) | #8a5a22 | economy badge, text-safe secondary | 5.22:1 |
+| ochre | #b0763a | decoration only: logo bar, timeline dots, availability dot | 3.39:1 (not for text) |
+| rule-strong | #7d7466 | control borders | 4.08:1 / 3.63:1 on paper-2 |
+| contact band | #173a38 → #0e2423 | dark teal | paper 12.5:1, #e3b877 6.3:1+ |
+
+Earlier palette "Register and ruled ink" (2026-12-15): warm register paper (Munsell 10YR 9.5/1 = #f5f0e9, the soil-colour notation used in archaeology and anthropology) with the red and blue ruling of ledger books. Chosen from the report "Portfolio colours for social researcher"; ledger blue replaced sage so clay and the secondary stay distinct for red-blind readers.
 
 **Mirror surface (owner request, 2026-12-15):** the page background is a fixed warm-silver mirror (`--mirror-1/2/3` = #eeece8 / #dcd9d3 / #cfcbc4) with diagonal sheen, a pointer-following highlight (fine pointers only, off with reduced motion) and bevelled edges. Cards are frosted glass (`--glass`, white top edge, soft shadow; opaque fallback without backdrop-filter). The portrait reflects in the mirror (`-webkit-box-reflect`, decorative). Contact is smoked mirror. `--rule-strong` darkened to #6e6455 to keep 3:1 on silver. Print turns all of it off. Ink, clay and ledger are unchanged; every text pair stays ≥4.5:1 across the silver range.
 
