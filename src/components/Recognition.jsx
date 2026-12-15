@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { gallery } from '../data.js';
 import Picture from './Picture.jsx';
+import Recognition3D from './Recognition3D.jsx';
 import { Close, Chevron } from './Icons.jsx';
 
 export default function Recognition() {
@@ -32,6 +33,12 @@ export default function Recognition() {
         <header className="section-head">
           <h2 id="recognition-title">Recognition</h2>
         </header>
+        <Recognition3D
+          onOpen={(i) => {
+            opener.current = document.querySelectorAll('.gallery-item')[i];
+            setIndex(i);
+          }}
+        />
         <ul className="gallery">
           {gallery.map((g, i) => (
             <li key={g.src}>

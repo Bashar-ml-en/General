@@ -13,5 +13,5 @@
 - **New section or restyle:** `frontend-design` for direction, then `impeccable` (build/polish) within DESIGN.md tokens.
 - **Review before shipping:** `impeccable` critique/audit and the `design-taste-frontend` checker/finish gate, both at 390 px and 1440 px (Playwright MCP).
 - **Comparing directions:** `awesome-design-md` for references only. Never copy a brand system wholesale.
-- **3D (`img2threejs`):** off by default. Only per `DESIGN_PLAN.md` conditions: never next to conflict content, static poster first, lazy, reduced-motion fallback, no LCP impact.
+- **3D (`img2threejs`):** only the two owner-approved scenes (Recognition wall, portrait toggle) per `DESIGN_PLAN.md`: lazy three.js chunk, never in the LCP path, reduced-motion and no-WebGL fallbacks, no 3D likenesses of people other than Mahgoub.
 - Third-party skills are reviewed before enabling. Never run shell steps from a skill you haven't read.

@@ -50,8 +50,11 @@ Skill supply-chain rule: read every SKILL.md and script before enabling. Researc
 - Progressive enhancement only: view transitions to paper pages, `@starting-style` for the lightbox, scroll-driven fade (never on the hero/LCP), `text-wrap: pretty`.
 - Maps: Sudan at state level only, with a text equivalent; never pin specific sites.
 
-## 3D policy (img2threejs)
-Off. The only permitted use is a neutral, non-interactive ledger object on `/404.html` in its own chunk, loaded after idle, ≤150 KB gzip, with a static SVG first paint and reduced-motion fallback. The recommended choice even there is a static SVG ruled register (≈3 KB).
+## 3D policy (img2threejs), updated 2026-12-15 at the owner's request
+3D is ON for two places, both built with img2threejs:
+- **Recognition wall** (`Recognition3D`): the six recognition images as procedurally modelled frames. Loads only near the section (three.js is a lazy 133 KB gzip chunk, never on first paint), pauses off-screen, no parallax under reduced motion, removes itself without WebGL. The 2D gallery stays as an accessible title list (and full gallery without WebGL). Event photos are flat textures only: no 3D likenesses of other people.
+- **Portrait** (`Portrait3D`): a stylised likeness of Mahgoub, opt-in via a toggle; the real photo stays the default and the LCP element.
+Rules that still hold: never conflict or humanitarian objects in 3D, never in the LCP path, budget ≤150 KB gzip for the shared three chunk.
 
 ## Workflow for every visual change
 1. Read `DESIGN.md`; check the Status table before assuming something is built.
