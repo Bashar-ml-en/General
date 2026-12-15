@@ -30,4 +30,4 @@ npx vercel --prod
 ```
 
 ## Privacy
-This repository is public. Documents containing passport or ID numbers are never committed, and photos are re-encoded without EXIF metadata. Partner organisations in Sudan are not named on the web page (the CV PDF is Mahgoub's own document and is published as supplied).
+This repository is public. Documents containing passport or ID numbers are never committed, and photos are re-encoded without EXIF metadata. Partner organisations in Sudan are not named on the web page or in the published CV PDF (the CV's NGO line is redacted).
