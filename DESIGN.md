@@ -5,7 +5,7 @@ description: Editorial "working paper" system for an early-career researcher in 
 # Values below are the SHIPPED tokens (src/styles.css). Proposed changes are listed in the
 # "Status" table in the body, never in this frontmatter.
 colors:
-  paper: "#f3eee0"
+  paper: "#f5f0e9"
   paper-2: "#e8dfc8"
   card: "#fbf8ef"
   ink: "#1f1a15"
@@ -129,11 +129,11 @@ over shadows), Al Jazeera (accent as marker with one meaning; flat, ruled surfac
 | Paper cards ≤320px | `minmax(0,1fr)` columns, wrapping DOI button (no sideways scroll) | n/a (shipped 2026-12-15) |
 
 ## 2. Color palette & roles
-Palette "Register and ruled ink" (2026-12-15): warm register paper (≈ Munsell 10YR 9.5/1) with the red and blue ruling of ledger books. Chosen from the report "Portfolio colours for social researcher"; ledger blue replaced sage so clay and the secondary stay distinct for red-blind readers.
+Palette "Register and ruled ink" (2026-12-15): warm register paper (Munsell 10YR 9.5/1 = #f5f0e9, the soil-colour notation used in archaeology and anthropology) with the red and blue ruling of ledger books. Chosen from the report "Portfolio colours for social researcher"; ledger blue replaced sage so clay and the secondary stay distinct for red-blind readers.
 
 | Token | Hex | Role (shipped) | Contrast |
 |---|---|---|---|
-| paper | #f3eee0 | canvas | n/a |
+| paper | #f5f0e9 | canvas | n/a |
 | paper-2 | #e8dfc8 | alternate band (Research, Training) | muted 5.72:1, clay 5.57:1 |
 | card | #fbf8ef | paper / note / training surfaces | muted 6.76:1 |
 | ink | #1f1a15 | text, primary button, contact band | n/a |
@@ -200,7 +200,7 @@ conflict imagery, maps or fieldwork props; add shadows, gradients or decorative 
 - Budgets: LCP ≤2.5s, CLS <0.1; JS ≈56 KB gzip today; any addition >10 KB gzip needs a written reason.
 
 ## 9. Agent prompt guide
-"Paper #f3eee0, ink #1f1a15, muted #5a5044; clay #9e2f1f only for links/focus/governance; sage
+"Paper #f5f0e9, ink #1f1a15, muted #5a5044; clay #9e2f1f only for links/focus/governance; sage
 #2b4a6f for political economy. Source Serif 4 for titles and venues, IBM Plex Sans for everything
 clickable, Plex Mono only for DOIs. Sentence case. Hairlines, not shadows. 3px radius. Real content
 from src/data.js only; never name the partner NGO. Check the Status table before assuming a

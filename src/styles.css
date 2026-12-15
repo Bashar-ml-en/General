@@ -1,6 +1,6 @@
 /* ---------- Tokens ---------- */
 :root {
-  --paper: #f3eee0;
+  --paper: #f5f0e9;
   --paper-2: #e8dfc8;
   --card: #fbf8ef;
   --ink: #1f1a15;
@@ -356,4 +356,20 @@ strong { font-weight: 600; }
   .certs tbody th { grid-column: 1 / -1; }
   .contact-list li { grid-template-columns: 1fr; gap: 4px; }
   .footer { flex-direction: column; }
+}
+
+/* ---------- Inline links: underlined, since no accent reaches 3:1 against ink ---------- */
+main p a:not([class]), main li a:not([class]), main td a:not([class]) {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+
+/* ---------- Print: white paper, black ink ---------- */
+@media print {
+  :root { --paper: #fff; --paper-2: #fff; --card: #fff; --ink: #000; --ink-2: #000; --muted: #333; }
+  .nav, .hero-actions, .filters, .paper-actions, .gallery, .lightbox, .skip, .p3d-root, .r3d-root, canvas { display: none !important; }
+  body { background: #fff; color: #000; }
+  .section, .contact { padding: 24px 0; background: #fff !important; color: #000 !important; }
+  .contact * { color: #000 !important; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; }
+  .paper, .note, .train-card { break-inside: avoid; box-shadow: none; }
 }
