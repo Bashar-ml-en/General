@@ -1,0 +1,56 @@
+import { person, stats, papers } from '../data.js';
+import Picture from './Picture.jsx';
+import { ArrowRight, Download } from './Icons.jsx';
+
+export default function Hero() {
+  const flagship = papers.find((p) => p.featured);
+  return (
+    <section className="hero" id="top">
+      <div className="wrap hero-grid">
+        <div className="hero-copy">
+          <p className="eyebrow">Sociology &amp; anthropology · Sudan &amp; the Horn of Africa</p>
+          <h1>
+            Who governs <em>when the state withdraws?</em>
+          </h1>
+          <p className="lede">
+            I’m <strong>{person.fullName}</strong>, a researcher studying how women-led NGOs and local civic
+            institutions keep everyday life running in wartime Sudan: who gets water, whose records count, and where
+            people turn for protection.
+          </p>
+          <div className="hero-actions">
+            <a className="btn btn-ink" href={`#paper-${flagship.slug}`}>
+              Read the flagship paper <ArrowRight />
+            </a>
+            <a className="btn btn-line" href={person.cv} download>
+              <Download /> Download CV
+            </a>
+          </div>
+          <p className="availability">
+            <span className="dot" aria-hidden="true" /> Open to MA/PhD study and research roles in sociology,
+            anthropology and humanitarian policy.
+          </p>
+        </div>
+        <figure className="hero-figure">
+          <Picture
+            src={person.portrait}
+            alt="Portrait of Mahgoub Abdelrahim in a dark suit, standing beside a Sudanese flag banner on the AIU campus"
+            width={960}
+            height={1280}
+            eager
+          />
+          <figcaption>Albukhary International University, Malaysia</figcaption>
+        </figure>
+      </div>
+      <div className="wrap">
+        <dl className="stats">
+          {stats.map((s) => (
+            <div key={s.label}>
+              <dt>{s.label}</dt>
+              <dd>{s.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </section>
+  );
+}
