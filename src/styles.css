@@ -379,3 +379,14 @@ main p a:not([class]), main li a:not([class]), main td a:not([class]) {
 #recognition:has(.r3d-ready) .gallery-item picture, #recognition:has(.r3d-ready) .gallery-item img { display: none; }
 #recognition:has(.r3d-ready) .gallery-item { border: 1px solid var(--rule-strong); border-radius: var(--radius); padding: 10px 12px; min-height: 44px; background: transparent; }
 #recognition:has(.r3d-ready) .gallery-title { margin: 0; font-size: 0.88rem; }
+
+/* ---------- Hero portrait: photo / 3D toggle ---------- */
+.hero-figure .hero-3d { aspect-ratio: 3 / 4; border-radius: var(--radius); background: var(--paper-2); overflow: hidden; }
+.view-toggle {
+  position: absolute; right: 12px; top: 12px; z-index: 2; min-height: 36px; padding: 0 14px;
+  font: 500 0.85rem/1 var(--sans); color: var(--ink); background: var(--card);
+  border: 1px solid var(--rule-strong); border-radius: 999px; cursor: pointer;
+}
+.view-toggle:hover { border-color: var(--ink); }
+.view-toggle[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+@media print { .view-toggle { display: none; } }

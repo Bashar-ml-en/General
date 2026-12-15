@@ -113,7 +113,6 @@ export default function Recognition3D({ onOpen }) {
       const canvas = renderer.domElement;
       canvas.className = 'r3d-canvas';
       canvas.setAttribute('aria-hidden', 'true');
-      canvas.setAttribute('tabindex', '-1');
       el.appendChild(canvas);
 
       let base = { center: new THREE.Vector3(), dist: 5 };

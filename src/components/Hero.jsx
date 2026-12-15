@@ -1,9 +1,12 @@
+import { useState } from 'react';
 import { person, papers } from '../data.js';
+import Portrait3D from './Portrait3D.jsx';
 import Picture from './Picture.jsx';
 import { ArrowRight, Download } from './Icons.jsx';
 
 export default function Hero() {
   const flagship = papers.find((p) => p.featured);
+  const [show3d, setShow3d] = useState(false);
   return (
     <section className="hero" id="top">
       <div className="wrap hero-grid">
@@ -39,14 +42,23 @@ export default function Hero() {
           </p>
         </div>
         <figure className="hero-figure">
-          <Picture
-            src={person.portrait}
-            alt="Portrait of Mahgoub Abdelrahim in a dark suit, standing beside a Sudanese flag banner on the AIU campus"
-            width={960}
-            height={1280}
-            eager
-          />
-          <figcaption>Albukhary International University, Malaysia</figcaption>
+          {show3d ? (
+            <Portrait3D className="hero-3d" />
+          ) : (
+            <Picture
+              src={person.portrait}
+              alt="Portrait of Mahgoub Abdelrahim in a dark suit, standing beside a Sudanese flag banner on the AIU campus"
+              width={960}
+              height={1280}
+              eager
+            />
+          )}
+          <button type="button" className="view-toggle" aria-pressed={show3d} onClick={() => setShow3d((v) => !v)}>
+            {show3d ? 'View photo' : 'View in 3D'}
+          </button>
+          <figcaption>
+            {show3d ? 'Stylised 3D model (drag to turn)' : 'Albukhary International University, Malaysia'}
+          </figcaption>
         </figure>
       </div>
       <div className="wrap">
