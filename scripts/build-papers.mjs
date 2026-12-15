@@ -44,7 +44,7 @@ ${meta.map(([k, v]) => `<meta name="${k}" content="${esc(v)}" />`).join('\n')}
 <meta property="og:title" content="${esc(p.title)}" />
 <meta property="og:description" content="${esc(p.summary.slice(0, 200))}…" />
 <meta property="og:url" content="${url}" />
-<meta property="og:image" content="${SITE_URL}/og-card.jpg" />
+<meta property="og:image" content="${SITE_URL}/og-card-2026.jpg" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="/paper.css" />
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...articleJsonLd(p) })}</script>
