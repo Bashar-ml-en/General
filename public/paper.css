@@ -1,4 +1,4 @@
-:root{--paper:#f6f1e6;--ink:#1c1a16;--muted:#5d574b;--clay:#9a3a24;--rule:rgba(28,26,22,.16)}
+:root{--paper:#f3eee0;--ink:#1f1a15;--muted:#5a5044;--clay:#9e2f1f;--rule:rgba(28,26,22,.16)}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Georgia,"Source Serif 4",serif}
 .paper{max-width:760px;margin:0 auto;padding:48px 24px 80px}
 a{color:var(--clay)}a:focus-visible{outline:3px solid var(--clay);outline-offset:3px}

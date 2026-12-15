@@ -1,16 +1,16 @@
 /* ---------- Tokens ---------- */
 :root {
-  --paper: #f6f1e6;
-  --paper-2: #ede5d3;
-  --card: #fbf8f1;
-  --ink: #1c1a16;
-  --ink-2: #3d3a33;
-  --muted: #5d574b;
-  --clay: #9a3a24;
-  --clay-soft: #b8492f;
-  --sage: #2f4c3c;
-  --rule: rgba(28, 26, 22, 0.14);
-  --rule-strong: rgba(28, 26, 22, 0.5);
+  --paper: #f3eee0;
+  --paper-2: #e8dfc8;
+  --card: #fbf8ef;
+  --ink: #1f1a15;
+  --ink-2: #3b342b;
+  --muted: #5a5044;
+  --clay: #9e2f1f;
+  --clay-soft: #b23a26;
+  --ledger: #2b4a6f;
+  --rule: rgba(31, 26, 21, 0.14);
+  --rule-strong: #877d6b;
 
   --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -134,7 +134,7 @@ strong { font-weight: 600; }
 .lede strong { color: var(--ink); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 .availability { display: flex; align-items: baseline; gap: 10px; margin-top: 28px; font-size: 0.92rem; color: var(--muted); max-width: 54ch; }
-.dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--sage); box-shadow: 0 0 0 4px rgba(47, 76, 60, 0.15); transform: translateY(-1px); }
+.dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ledger); box-shadow: 0 0 0 4px rgba(43, 74, 111, 0.15); transform: translateY(-1px); }
 
 .hero-figure { margin: 0; position: relative; }
 .hero-figure picture { aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--radius); background: var(--paper-2); }
@@ -210,7 +210,7 @@ strong { font-weight: 600; }
   padding: 6px 9px; border-radius: 2px; background: var(--ink); color: var(--paper);
 }
 .badge-governance { background: var(--clay); }
-.badge-economy { background: var(--sage); }
+.badge-economy { background: var(--ledger); }
 .paper h3 { font-size: 1.3rem; line-height: 1.22; }
 .paper h3 a { text-decoration: none; }
 .paper h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }

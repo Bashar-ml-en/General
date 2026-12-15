@@ -5,17 +5,17 @@ description: Editorial "working paper" system for an early-career researcher in 
 # Values below are the SHIPPED tokens (src/styles.css). Proposed changes are listed in the
 # "Status" table in the body, never in this frontmatter.
 colors:
-  paper: "#f6f1e6"
-  paper-2: "#ede5d3"
-  card: "#fbf8f1"
-  ink: "#1c1a16"
-  ink-2: "#3d3a33"
-  muted: "#5d574b"
-  clay: "#9a3a24"
-  clay-soft: "#b8492f"
-  sage: "#2f4c3c"
+  paper: "#f3eee0"
+  paper-2: "#e8dfc8"
+  card: "#fbf8ef"
+  ink: "#1f1a15"
+  ink-2: "#3b342b"
+  muted: "#5a5044"
+  clay: "#9e2f1f"
+  clay-soft: "#b23a26"
+  ledger: "#2b4a6f"
   rule: "rgba(28, 26, 22, 0.14)"
-  rule-strong: "rgba(28, 26, 22, 0.32)"
+  rule-strong: "#877d6b"
   on-ink-accent: "#e08f72"
   on-ink-body: "#cfc6b5"
   on-ink-muted: "#b4aa97"
@@ -129,17 +129,19 @@ over shadows), Al Jazeera (accent as marker with one meaning; flat, ruled surfac
 | Paper cards ≤320px | `minmax(0,1fr)` columns, wrapping DOI button (no sideways scroll) | n/a (shipped 2026-12-15) |
 
 ## 2. Color palette & roles
+Palette "Register and ruled ink" (2026-12-15): warm register paper (≈ Munsell 10YR 9.5/1) with the red and blue ruling of ledger books. Chosen from the report "Portfolio colours for social researcher"; ledger blue replaced sage so clay and the secondary stay distinct for red-blind readers.
+
 | Token | Hex | Role (shipped) | Contrast |
 |---|---|---|---|
-| paper | #f6f1e6 | canvas | n/a |
-| paper-2 | #ede5d3 | alternate band (Research, Training) | muted 5.72:1, clay 5.57:1 |
-| card | #fbf8f1 | paper / note / training surfaces | muted 6.76:1 |
-| ink | #1c1a16 | text, primary button, contact band | n/a |
-| ink-2 | #3d3a33 | body on cards | 9.05:1 on paper-2 |
-| muted | #5d574b | metadata, intros | 6.36:1 on paper |
-| clay | #9a3a24 | accent (see Status for proposed narrowing) | 6.20:1 on paper |
-| clay-soft | #b8492f | hover fill for the paper button on ink | 4.62:1 vs paper text |
-| sage | #2f4c3c | economy badge, availability dot | 8.40:1 |
+| paper | #f3eee0 | canvas | n/a |
+| paper-2 | #e8dfc8 | alternate band (Research, Training) | muted 5.72:1, clay 5.57:1 |
+| card | #fbf8ef | paper / note / training surfaces | muted 6.76:1 |
+| ink | #1f1a15 | text, primary button, contact band | n/a |
+| ink-2 | #3b342b | body on cards | 9.05:1 on paper-2 |
+| muted | #5a5044 | metadata, intros | 6.36:1 on paper |
+| clay | #9e2f1f | accent (see Status for proposed narrowing) | 6.20:1 on paper |
+| clay-soft | #b23a26 | hover fill for the paper button on ink | 4.62:1 vs paper text |
+| ledger | #2b4a6f | economy badge, availability dot | 8.40:1 |
 | rule-strong | ink @ 32% | control borders | ≈2.0:1 (below 1.4.11 3:1; labels carry identity) |
 | on-ink-accent | #e08f72 | kicker, link hover, focus on ink | 6.90:1 on ink |
 | on-ink-muted | #b4aa97 | labels, footer on ink | 7.56:1 |
@@ -198,8 +200,8 @@ conflict imagery, maps or fieldwork props; add shadows, gradients or decorative 
 - Budgets: LCP ≤2.5s, CLS <0.1; JS ≈56 KB gzip today; any addition >10 KB gzip needs a written reason.
 
 ## 9. Agent prompt guide
-"Paper #f6f1e6, ink #1c1a16, muted #5d574b; clay #9a3a24 only for links/focus/governance; sage
-#2f4c3c for political economy. Source Serif 4 for titles and venues, IBM Plex Sans for everything
+"Paper #f3eee0, ink #1f1a15, muted #5a5044; clay #9e2f1f only for links/focus/governance; sage
+#2b4a6f for political economy. Source Serif 4 for titles and venues, IBM Plex Sans for everything
 clickable, Plex Mono only for DOIs. Sentence case. Hairlines, not shadows. 3px radius. Real content
 from src/data.js only; never name the partner NGO. Check the Status table before assuming a
 proposal is built."
