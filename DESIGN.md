@@ -190,7 +190,7 @@ Do: real content only; status labels match the DOI record; author order follows 
 structure as the signature; partner NGO unnamed in copy, alt text, captions, file names and metadata.
 Don't: colour or italicise a phrase inside any headline other than the pinned hero title; set small achievements in big numerals;
 add tracked uppercase labels, middle-dot meta strings or numbered markers on non-sequences; add
-conflict imagery, maps or fieldwork props; add shadows, gradients or decorative 3D.
+conflict imagery, maps or fieldwork props; add shadows or gradients outside the 3D scenes; add 3D anywhere except the two owner-approved scenes in DESIGN_PLAN.md.
 
 ## 8. Responsive behavior
 - Breakpoints: 1020px (nav collapses; agenda one column; skills 2-up; gallery 2-up), 820px (hero, papers, split, experience, training, contact all one column; stats 2-up; portrait max 380px), 560px (16px body; skills and gallery 1-up; certificate table stacks; contact rows stack; footer stacks).
