@@ -18,7 +18,7 @@
 
   --wrap: 1180px;
   --gutter: clamp(20px, 4vw, 40px);
-  --section: clamp(72px, 10vw, 128px);
+  --section: clamp(64px, 8vw, 104px);
   --radius: 3px;
 }
 
@@ -124,9 +124,9 @@ strong { font-weight: 600; }
 }
 
 /* ---------- Hero ---------- */
-.hero { padding: clamp(48px, 8vw, 96px) 0 0; }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr); gap: clamp(32px, 6vw, 80px); align-items: end; }
-.hero h1 { font-size: clamp(2.5rem, 5vw, 4.35rem); line-height: 1.04; letter-spacing: -0.025em; max-width: 17ch; text-wrap: balance; }
+.hero { padding: clamp(40px, 6vw, 80px) 0 0; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
+.hero h1 { font-size: clamp(2.3rem, 4.1vw, 3.55rem); line-height: 1.06; letter-spacing: -0.022em; text-wrap: balance; }
 .hero h1 .title-main, .hero h1 .title-sub { display: block; }
 .hero h1 .title-sub { margin-top: 0.12em; }
 .hero h1 em { font-style: italic; color: var(--clay); }
@@ -136,17 +136,13 @@ strong { font-weight: 600; }
 .availability { display: flex; align-items: baseline; gap: 10px; margin-top: 28px; font-size: 0.92rem; color: var(--muted); max-width: 54ch; }
 .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ledger); box-shadow: 0 0 0 4px rgba(43, 74, 111, 0.15); transform: translateY(-1px); }
 
-.hero-figure { margin: 0; position: relative; }
+.hero-figure { margin: 0; position: relative; width: 100%; max-width: 400px; justify-self: end; }
 .hero-figure picture { aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--radius); background: var(--paper-2); }
 .hero-figure img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-.hero-figure::before {
-  content: ''; position: absolute; top: 14px; left: 14px; width: 100%; aspect-ratio: 3 / 4; border: 1px solid var(--rule-strong);
-  border-radius: var(--radius); z-index: -1;
-}
 .hero-figure figcaption { margin-top: 26px; font: 0.75rem/1.4 var(--mono); color: var(--muted); }
 
 .cite-slip {
-  margin: clamp(48px, 7vw, 88px) 0 0; padding: 22px 0 24px;
+  margin: clamp(40px, 5vw, 64px) 0 0; padding: 20px 0 22px;
   border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule);
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 32px; align-items: end;
 }
@@ -375,7 +371,7 @@ main p a:not([class]), main li a:not([class]), main td a:not([class]) {
 }
 
 /* ---------- Recognition: when the 3D wall is live, the 2D gallery becomes a compact title list ---------- */
-#recognition:has(.r3d-ready) .gallery { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; margin-top: 18px; }
+#recognition:has(.r3d-ready) .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
 #recognition:has(.r3d-ready) .gallery-item picture, #recognition:has(.r3d-ready) .gallery-item img { display: none; }
 #recognition:has(.r3d-ready) .gallery-item { border: 1px solid var(--rule-strong); border-radius: var(--radius); padding: 10px 12px; min-height: 44px; background: transparent; }
 #recognition:has(.r3d-ready) .gallery-title { margin: 0; font-size: 0.88rem; }
@@ -415,7 +411,6 @@ body::before {
       transparent 78%, rgba(255, 255, 255, 0.3) 83%, transparent 88%),
     radial-gradient(140% 110% at 50% 40%, transparent 55%, rgba(60, 54, 46, 0.1) 100%),
     linear-gradient(180deg, var(--mirror-1) 0%, var(--mirror-2) 46%, var(--mirror-3) 78%, var(--mirror-2) 100%);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6), inset 0 0 0 7px rgba(120, 112, 100, 0.12);
 }
 
 .nav { background: rgba(238, 236, 232, 0.72); border-bottom-color: var(--glass-edge); box-shadow: 0 1px 0 rgba(31, 26, 21, 0.08); }
@@ -459,3 +454,9 @@ body::before {
   .hero-figure picture { -webkit-box-reflect: unset; }
   .contact { background: #fff !important; }
 }
+
+@media (max-width: 1020px) { .hero-figure { justify-self: start; } }
+@media (max-width: 620px) { #recognition:has(.r3d-ready) .gallery { grid-template-columns: minmax(0, 1fr); } }
+
+/* Hero citation title keeps its own hover rule, not the inline-link underline. */
+main p.cite-title a { text-decoration: none; }
