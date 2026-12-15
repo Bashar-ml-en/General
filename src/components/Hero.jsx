@@ -8,7 +8,14 @@ export default function Hero() {
     <section className="hero" id="top">
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">{person.role}</p>
+          <p className="eyebrow">
+            {person.role.split(' | ').map((part, i) => (
+              <span key={part} className="eyebrow-part">
+                {i > 0 && <span className="eyebrow-sep" aria-hidden="true"> | </span>}
+                {part}
+              </span>
+            ))}
+          </p>
           <h1>
             Who governs <em>when the state withdraws?</em>
           </h1>

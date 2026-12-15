@@ -127,8 +127,13 @@ strong { font-weight: 600; }
 .hero { padding: clamp(48px, 8vw, 96px) 0 0; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr); gap: clamp(32px, 6vw, 80px); align-items: end; }
 .eyebrow {
-  font: 500 0.78rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: 0.12em;
-  color: var(--clay); margin-bottom: 28px;
+  font: 500 1rem/1.5 var(--sans); letter-spacing: 0.005em;
+  color: var(--clay); margin-bottom: 26px;
+}
+.eyebrow-sep { color: var(--muted); font-weight: 400; }
+@media (max-width: 820px) {
+  .eyebrow-part { display: block; }
+  .eyebrow-sep { display: none; }
 }
 .hero h1 { font-size: clamp(2.7rem, 6.6vw, 5.4rem); line-height: 1.02; letter-spacing: -0.025em; max-width: 12ch; }
 .hero h1 em { font-style: italic; color: var(--clay); }
