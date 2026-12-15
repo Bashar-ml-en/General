@@ -8,7 +8,7 @@ export default function Hero() {
     <section className="hero" id="top">
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">Sociology &amp; anthropology · Sudan &amp; the Horn of Africa</p>
+          <p className="eyebrow">{person.role}</p>
           <h1>
             Who governs <em>when the state withdraws?</em>
           </h1>

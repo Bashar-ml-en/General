@@ -1,0 +1,43 @@
+{
+  "$comment": "Design skills used on this project. Not vendored (about 52 MB in total, and the repo is shared): install them with scripts/install-design-skills.sh. Upstream, licence and version were verified against the GitHub API on 2026-12-15.",
+  "skills": [
+    {
+      "name": "impeccable",
+      "use": "Critique, audit, polish and animate the UI; DESIGN.md design system; `npx impeccable detect` lint",
+      "upstream": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "tested_version": "4.13.1",
+      "install": "npx impeccable install"
+    },
+    {
+      "name": "design-taste-frontend",
+      "use": "Anti-slop taste rules plus the browser checker and finish gate before shipping visual changes",
+      "upstream": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "tested_version": "2.5.1",
+      "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend"
+    },
+    {
+      "name": "frontend-design",
+      "use": "Aesthetic direction, typography and composition when adding new sections",
+      "upstream": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0",
+      "install": "/plugin marketplace add anthropics/skills  then  /plugin install example-skills@anthropic-agent-skills"
+    },
+    {
+      "name": "awesome-design-md",
+      "use": "Reference library of 134 brand DESIGN.md files, for comparing directions and structuring our DESIGN.md",
+      "upstream": "https://github.com/VoltAgent/awesome-design-md",
+      "license": "MIT",
+      "install": "git clone --depth 1 https://github.com/VoltAgent/awesome-design-md ~/.claude/skills/awesome-design-md  (add a SKILL.md wrapper)"
+    },
+    {
+      "name": "img2threejs",
+      "use": "Procedural Three.js models from a reference image. Optional for this site: see DESIGN_PLAN.md for when (not) to use 3D",
+      "upstream": "https://github.com/img2threejs/img2threejs",
+      "license": "Apache-2.0",
+      "tested_version": "2.0.1",
+      "install": "npx --yes img2threejs@latest install"
+    }
+  ]
+}

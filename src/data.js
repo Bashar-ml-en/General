@@ -7,7 +7,7 @@ export const SITE_URL = 'https://mahgoub-portfolio.vercel.app';
 export const person = {
   fullName: 'Mahgoub Osman Mahgoub Abdelrahim',
   shortName: 'Mahgoub Abdelrahim',
-  role: 'Sociological & Anthropological Researcher',
+  role: 'Sociological & Anthropological Researcher | Human Resource Management Graduate',
   focus: 'Informal governance, gender and conflict in Sudan',
   email: 'mahgoubosman2024@gmail.com',
   linkedin: 'https://www.linkedin.com/in/mahgoub-abdelrahim-742188322',

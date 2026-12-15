@@ -52,7 +52,7 @@ public/                  ← cv/, papers/<slug>/, certificates/, media/ (WebP + 
 ```
 
 Build: `npm run build` runs four steps: paper pages, the client build, the SSR build, then prerender.
-Design: an editorial "field journal" style. Warm paper, ink, clay accent; Source Serif 4, IBM Plex Sans and IBM Plex Mono.
+Design: an editorial "ledger" style. Warm paper, ink, clay accent; Source Serif 4, IBM Plex Sans and IBM Plex Mono.
 
 ## 4. Claude Code setup recommendations (claude-code-setup)
 
