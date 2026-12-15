@@ -87,8 +87,8 @@ export default function Publications() {
           <p className="kicker">Publications &amp; preprints</p>
           <h2 id="research-title">Research</h2>
           <p className="section-intro">
-            Each entry shows its status as published. Working papers, preprints and repository reports are labelled
-            as such and listed apart from peer-reviewed work.
+            Each entry is labelled with its status as published: working paper, research report, preprint under
+            review or peer-reviewed article.
           </p>
         </header>
         <div className="filters" role="group" aria-label="Filter papers by theme">

@@ -85,12 +85,7 @@ Design: an editorial "field journal" style. Warm paper, ink, clay accent; Source
 - [ ] Optionally a **custom domain** (for example `mahgoubabdelrahim.com`, about $10 a year).
 - [ ] A **writing-sample PDF**: a 10–15 page excerpt matched to the target programme.
 
-**Facts to confirm (flagged in the source documents):**
-- [ ] **Topology preprint author order.** The Research Square record lists Abdelrahim first; the manuscript's page 2 lists Abdelkarim, Eltayeb, Abdelrahim. The site follows the DOI record.
-- [ ] **Internship title.** The site uses the letter's *Administrative Intern (HR & Finance)*; the CV says *HR & Finance Intern*.
-- [ ] **NGO name.** It is withheld on the site for safety. Restore it in `src/data.js` only if he and the NGO agree.
-- [ ] **Phone number.** It is not shown on the page, but the CV PDF includes it. Consider a public CV without it.
-- [ ] Update the CV with the certificates it is missing, and fix the Google Data Analytics date to Apr 2025.
+**Facts to confirm:** tracked privately with Mahgoub, outside this public repo.
 
 **Later:**
 - A per-paper OG image (`@vercel/og`).

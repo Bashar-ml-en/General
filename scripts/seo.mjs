@@ -28,7 +28,7 @@ export const personJsonLd = () => ({
     image: `${SITE_URL}${person.portrait}.jpg`,
     email: `mailto:${person.email}`,
     url: SITE_URL,
-    sameAs: [person.linkedin, ...papers.filter((p) => p.authors.length === 1).map((p) => `https://doi.org/${p.doi}`)],
+    sameAs: [person.linkedin],
     alumniOf: { '@type': 'CollegeOrUniversity', name: person.university },
     knowsAbout: ['Sociology', 'Social anthropology', 'Informal governance', 'Humanitarianism', 'Gender and conflict', 'Sudan', 'Quantitative methods'],
     knowsLanguage: ['ar', 'en'],

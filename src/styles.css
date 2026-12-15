@@ -259,7 +259,8 @@ strong { font-weight: 600; }
 .certs thead th { font: 500 0.72rem var(--mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); border-top: 0; }
 .certs tbody th { font-weight: 500; }
 .certs td { color: var(--ink-2); }
-.cert-links { white-space: nowrap; display: flex; gap: 14px; }
+.cert-links { white-space: nowrap; }
+.cert-links a + a { margin-left: 14px; }
 .cert-links a { display: inline-flex; align-items: center; gap: 4px; color: var(--clay); font-weight: 500; min-height: 24px; }
 
 /* ---------- Recognition ---------- */

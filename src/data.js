@@ -181,7 +181,7 @@ export const experience = [
         body: 'Coordinated administration, beneficiary and personnel records, and daily operations during active conflict. This practitioner experience prompted the research questions behind the SSRN paper on informal governance.',
       },
       {
-        when: '2026 – present',
+        when: 'Present',
         where: 'Independent',
         title: 'Co-founder',
         org: 'SIP — independent research institute',
@@ -277,7 +277,7 @@ export const certificates = [
 export const skills = [
   { title: 'Research methods', body: 'Conceptual and document-based research design, literature synthesis, triangulation against agency reporting, reflexive practitioner methodology, academic and policy writing.' },
   { title: 'Regional knowledge', body: 'NGO administration and humanitarian coordination in Kassala and Eastern Sudan; gender and conflict dynamics in Sudan and the Horn of Africa.' },
-  { title: 'Quantitative tools', body: 'Excel, SPSS, SQL, Power BI; machine-learning workflows (CatBoost, scikit-learn); HR systems including SAP, Oracle HCM and Workday.' },
+  { title: 'Quantitative tools', body: 'Excel, SPSS, SQL, Power BI; machine-learning workflows (CatBoost gradient boosting, persistent homology); HR systems including SAP, Oracle HCM and Workday.' },
   { title: 'Languages', body: 'Arabic (native) · English (fluent)' },
 ];
 
