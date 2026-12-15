@@ -2,15 +2,14 @@ import { useEffect, useRef } from 'react';
 
 /* Orbiting point field behind every section after the hero.
    Adapted from the owner's own portfolio (My_Portfolio, ParticleField.jsx)
-   for an ivory page: deep-teal and ochre points on a tilted 3D disc,
+   for the dark green page: glowing mint and amber points on a tilted 3D disc,
    inner rings orbit faster, perspective gives depth, scrolling turns the
-   disc and the cursor leans it. Drawn with normal blending at low alpha so
-   text stays readable. Hidden while the hero fills the screen, paused when
+   disc and the cursor leans it. Additive blending makes them glow. Hidden while the hero fills the screen, paused when
    the tab is hidden, one still frame under reduced motion. Plain 2D canvas:
    no three.js, so it costs nothing on first paint. */
 
-const TEAL = '31,95,91';
-const OCHRE = '176,118,58';
+const TEAL = '120,235,212';   // glowing mint
+const OCHRE = '255,196,120';  // warm amber glow
 
 function makeSprite(rgb) {
   const s = 48;
@@ -19,7 +18,8 @@ function makeSprite(rgb) {
   const g = c.getContext('2d');
   const grad = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
   grad.addColorStop(0, `rgba(${rgb},1)`);
-  grad.addColorStop(0.35, `rgba(${rgb},0.55)`);
+  grad.addColorStop(0.18, `rgba(${rgb},0.85)`);
+  grad.addColorStop(0.5, `rgba(${rgb},0.16)`);
   grad.addColorStop(1, `rgba(${rgb},0)`);
   g.fillStyle = grad;
   g.fillRect(0, 0, s, s);
@@ -46,7 +46,7 @@ export default function OrbitField() {
     };
 
     const seed = () => {
-      const count = w < 700 ? 340 : 760;
+      const count = w < 700 ? 480 : 1000;
       points = Array.from({ length: count }, () => {
         const inner = Math.random() < 0.38;
         const r = inner ? 0.55 + Math.random() * 0.25 : 0.8 + Math.pow(Math.random(), 0.7) * 1.1;
@@ -84,6 +84,7 @@ export default function OrbitField() {
       const cT = Math.cos(tilt), sT = Math.sin(tilt), cR = Math.cos(roll), sR = Math.sin(roll);
       const cx = w * 0.5, cy = h * 0.54, R = w > h ? w * 0.3 : w * 0.52, cam = 3.2;
       const near = [];
+      ctx.globalCompositeOperation = 'lighter'; // additive blend: points glow on the dark green
       for (const p of points) {
         if (!reduce) p.a += p.speed * 16;
         const a = p.a + spin;
@@ -95,11 +96,12 @@ export default function OrbitField() {
         if (sx < -20 || sx > w + 20 || sy < -20 || sy > h + 20) continue;
         const depth = Math.min(1, Math.max(0, (z1 + 1.9) / 3.8));
         const tw = reduce ? 1 : 0.75 + 0.25 * Math.sin(t * 0.0013 + p.phase);
-        const size = (2 + 5.5 * depth * depth) * persp;
-        ctx.globalAlpha = Math.min(1, (0.16 + 0.5 * depth) * tw) * fade;
+        const size = (2.6 + 7 * depth * depth) * persp;
+        ctx.globalAlpha = Math.min(1, (0.28 + 0.72 * depth) * tw) * fade;
         ctx.drawImage(sprites[p.ochre ? 1 : 0], sx - size, sy - size, size * 2, size * 2);
         if (depth > 0.74 && near.length < 220) near.push(sx, sy);
       }
+      ctx.globalCompositeOperation = 'source-over';
       ctx.strokeStyle = `rgb(${TEAL})`;
       ctx.lineWidth = 0.6;
       const maxD = Math.min(110, w * 0.08);
@@ -107,7 +109,7 @@ export default function OrbitField() {
         for (let j = i + 2; j < near.length; j += 2) {
           const d = Math.hypot(near[i] - near[j], near[i + 1] - near[j + 1]);
           if (d < maxD) {
-            ctx.globalAlpha = (1 - d / maxD) * 0.16 * fade;
+            ctx.globalAlpha = (1 - d / maxD) * 0.14 * fade;
             ctx.beginPath(); ctx.moveTo(near[i], near[i + 1]); ctx.lineTo(near[j], near[j + 1]); ctx.stroke();
           }
         }

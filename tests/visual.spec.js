@@ -32,15 +32,15 @@ test('portfolio renders: title, papers, recognition, palette, no errors, no over
   await page.keyboard.press('Escape');
   await expect(page.locator('.lightbox')).toBeHidden();
 
-  // Ivory/teal palette is live and no old clay red remains.
-  expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(244, 241, 234)');
-  const oldRed = await page.evaluate(() =>
+  // Dark green theme is live and no ivory canvas remains.
+  expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(13, 34, 31)');
+  const oldIvory = await page.evaluate(() =>
     [...document.querySelectorAll('*')].some((el) => {
       const s = getComputedStyle(el);
-      return [s.color, s.backgroundColor, s.borderTopColor].includes('rgb(158, 47, 31)');
+      return [s.color, s.backgroundColor, s.borderTopColor].includes('rgb(244, 241, 234)');
     }),
   );
-  expect(oldRed).toBe(false);
+  expect(oldIvory).toBe(false);
 
   for (const id of SECTIONS) {
     const s = page.locator(`#${id}`);

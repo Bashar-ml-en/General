@@ -130,7 +130,10 @@ over shadows), Al Jazeera (accent as marker with one meaning; flat, ruled surfac
 | Paper cards ≤320px | `minmax(0,1fr)` columns, wrapping DOI button (no sideways scroll) | n/a (shipped 2026-12-15) |
 
 ## 2. Color palette & roles
-**Current palette, "Ivory and deep teal" (owner choice, 2026-12-15).** Supersedes the register and mirror colours below, which are kept as history. Token names stay the same so components need no change: `clay` now holds the teal accent and `ledger` the dark ochre.
+
+**Current theme, "Dark green with glowing orbit" (owner request, 2026-12-15).** Supersedes the ivory palette below (kept as history). Tokens are inverted, names unchanged: paper #0d221f (canvas), paper-2 #12302b, card #163631, ink #eef3ef (text), ink-2 #c9d6d1, muted #9fb3ad, clay #6fcfbf (light teal accent), clay-soft #8fdccf, ledger #e3b877 (light ochre), ochre #d9a35b, rule-strong #6b8a83. Every text pair is ≥5.9:1, and dark text on the accent fills ≥8.9:1. The orbit field draws glowing mint and amber points with additive blending. Contact band #061210. Print falls back to black on white with the dark teal accent.
+
+**Earlier palette, "Ivory and deep teal" (owner choice, 2026-12-15).** Supersedes the register and mirror colours below, which are kept as history. Token names stay the same so components need no change: `clay` now holds the teal accent and `ledger` the dark ochre.
 
 | Token | Hex | Role | Contrast |
 |---|---|---|---|
