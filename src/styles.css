@@ -390,3 +390,72 @@ main p a:not([class]), main li a:not([class]), main td a:not([class]) {
 .view-toggle:hover { border-color: var(--ink); }
 .view-toggle[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 @media print { .view-toggle { display: none; } }
+
+/* ---------- Mirror surface (owner request 2026-12-15) ----------
+   The page sits on a silvered mirror: a fixed, warm-silver layer with
+   diagonal sheen, a soft highlight that follows the pointer, and darker
+   bevelled edges. Content panes are frosted glass laid on the mirror. */
+:root {
+  --mirror-1: #eeece8;
+  --mirror-2: #dcd9d3;
+  --mirror-3: #cfcbc4;
+  --glass: rgba(250, 249, 246, 0.66);
+  --glass-edge: rgba(255, 255, 255, 0.75);
+  --rule-strong: #6e6455;
+  --mx: 70%;
+  --my: 18%;
+}
+body { background: var(--mirror-2); }
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(900px 640px at var(--mx) var(--my), rgba(255, 255, 255, 0.55), transparent 62%),
+    linear-gradient(112deg, transparent 18%, rgba(255, 255, 255, 0.38) 24%, transparent 31%,
+      transparent 52%, rgba(255, 255, 255, 0.24) 56%, transparent 60%,
+      transparent 78%, rgba(255, 255, 255, 0.3) 83%, transparent 88%),
+    radial-gradient(140% 110% at 50% 40%, transparent 55%, rgba(60, 54, 46, 0.1) 100%),
+    linear-gradient(180deg, var(--mirror-1) 0%, var(--mirror-2) 46%, var(--mirror-3) 78%, var(--mirror-2) 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6), inset 0 0 0 7px rgba(120, 112, 100, 0.12);
+}
+
+.nav { background: rgba(238, 236, 232, 0.72); border-bottom-color: var(--glass-edge); box-shadow: 0 1px 0 rgba(31, 26, 21, 0.08); }
+.section-alt {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08));
+  border-top: 1px solid var(--glass-edge); border-bottom: 1px solid rgba(31, 26, 21, 0.08);
+}
+
+.note, .paper, .training-card, .hero-figure .hero-3d {
+  background: var(--glass);
+  border-color: var(--glass-edge);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 18px 40px -28px rgba(40, 34, 28, 0.45);
+  -webkit-backdrop-filter: blur(14px) saturate(115%);
+  backdrop-filter: blur(14px) saturate(115%);
+}
+.paper:hover { border-color: #fff; box-shadow: inset 0 1px 0 #fff, 0 22px 46px -26px rgba(40, 34, 28, 0.55); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .note, .paper, .training-card, .hero-figure .hero-3d { background: rgba(250, 249, 246, 0.92); }
+}
+
+/* The portrait stands on the mirror and reflects in it (Chromium/Safari; decorative only). */
+.hero-figure picture {
+  -webkit-box-reflect: below 3px linear-gradient(transparent 80%, rgba(255, 255, 255, 0.32));
+}
+.hero-figure figcaption { margin-top: clamp(64px, 9vw, 104px); }
+@supports not (-webkit-box-reflect: below) { .hero-figure figcaption { margin-top: 26px; } }
+
+/* Contact: smoked mirror. */
+.contact {
+  background:
+    linear-gradient(112deg, transparent 30%, rgba(255, 255, 255, 0.06) 38%, transparent 46%),
+    linear-gradient(170deg, #2b2620 0%, #17130f 58%, #231e18 100%);
+}
+
+@media (max-width: 1020px) {
+  .nav-links { background: rgba(236, 234, 230, 0.97); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+}
+@media print {
+  body::before { display: none; }
+  .note, .paper, .training-card { background: #fff !important; box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; border-color: #999 !important; }
+  .hero-figure picture { -webkit-box-reflect: unset; }
+  .contact { background: #fff !important; }
+}

@@ -131,6 +131,8 @@ over shadows), Al Jazeera (accent as marker with one meaning; flat, ruled surfac
 ## 2. Color palette & roles
 Palette "Register and ruled ink" (2026-12-15): warm register paper (Munsell 10YR 9.5/1 = #f5f0e9, the soil-colour notation used in archaeology and anthropology) with the red and blue ruling of ledger books. Chosen from the report "Portfolio colours for social researcher"; ledger blue replaced sage so clay and the secondary stay distinct for red-blind readers.
 
+**Mirror surface (owner request, 2026-12-15):** the page background is a fixed warm-silver mirror (`--mirror-1/2/3` = #eeece8 / #dcd9d3 / #cfcbc4) with diagonal sheen, a pointer-following highlight (fine pointers only, off with reduced motion) and bevelled edges. Cards are frosted glass (`--glass`, white top edge, soft shadow; opaque fallback without backdrop-filter). The portrait reflects in the mirror (`-webkit-box-reflect`, decorative). Contact is smoked mirror. `--rule-strong` darkened to #6e6455 to keep 3:1 on silver. Print turns all of it off. Ink, clay and ledger are unchanged; every text pair stays ≥4.5:1 across the silver range.
+
 | Token | Hex | Role (shipped) | Contrast |
 |---|---|---|---|
 | paper | #f5f0e9 | canvas | n/a |
