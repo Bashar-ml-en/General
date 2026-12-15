@@ -7,6 +7,8 @@ import Experience from './components/Experience.jsx';
 import Training from './components/Training.jsx';
 import Recognition from './components/Recognition.jsx';
 import Contact from './components/Contact.jsx';
+import OrbitField from './components/OrbitField.jsx';
+import ScrollProgress from './components/ScrollProgress.jsx';
 
 export default function App() {
   // Mirror highlight follows the pointer (fine pointers only, never with reduced motion).
@@ -29,6 +31,8 @@ export default function App() {
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
+      <OrbitField />
+      <ScrollProgress />
       <Nav />
       <main id="main">
         <Hero />

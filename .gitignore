@@ -7,3 +7,5 @@ dist-ssr
 .env.*
 .vercel
 .lighthouseci
+test-results/
+playwright-report/
