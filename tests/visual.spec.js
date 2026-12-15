@@ -33,7 +33,7 @@ test('portfolio renders: title, papers, recognition, palette, no errors, no over
   await expect(page.locator('.lightbox')).toBeHidden();
 
   // Dark green theme is live and no ivory canvas remains.
-  expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(13, 34, 31)');
+  expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(34, 23, 15)');
   const oldIvory = await page.evaluate(() =>
     [...document.querySelectorAll('*')].some((el) => {
       const s = getComputedStyle(el);

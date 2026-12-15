@@ -2,14 +2,14 @@ import { useEffect, useRef } from 'react';
 
 /* Orbiting point field behind every section after the hero.
    Adapted from the owner's own portfolio (My_Portfolio, ParticleField.jsx)
-   for the dark green page: glowing mint and amber points on a tilted 3D disc,
+   for the dark green page: glowing amber and pale-gold points on a tilted 3D disc,
    inner rings orbit faster, perspective gives depth, scrolling turns the
    disc and the cursor leans it. Additive blending makes them glow. Hidden while the hero fills the screen, paused when
    the tab is hidden, one still frame under reduced motion. Plain 2D canvas:
    no three.js, so it costs nothing on first paint. */
 
-const TEAL = '120,235,212';   // glowing mint
-const OCHRE = '255,196,120';  // warm amber glow
+const TEAL = '255,207,138';   // glowing amber
+const OCHRE = '255,226,176';  // pale gold glow
 
 function makeSprite(rgb) {
   const s = 48;

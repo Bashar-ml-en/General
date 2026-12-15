@@ -1,17 +1,17 @@
 /* ---------- Tokens ---------- */
 :root {
-  --paper: #0d221f;   /* deep green canvas (dark theme, owner request) */
-  --paper-2: #12302b;
-  --card: #163631;
-  --ink: #eef3ef;
-  --ink-2: #c9d6d1;
-  --muted: #9fb3ad;
-  --clay: #6fcfbf;   /* light teal accent on dark green */
-  --clay-soft: #8fdccf;
-  --ledger: #e3b877;  /* light ochre: secondary */
-  --ochre: #d9a35b;   /* ochre details */
-  --rule: rgba(238, 243, 239, 0.14);
-  --rule-strong: #6b8a83;
+  --paper: #22170f;   /* espresso canvas (owner choice) */
+  --paper-2: #2b1e14;
+  --card: #33241a;
+  --ink: #f3ece4;
+  --ink-2: #d8ccbf;
+  --muted: #b3a596;
+  --clay: #e0b57a;   /* amber accent */
+  --clay-soft: #ecc896;
+  --ledger: #d99a7a;   /* terracotta: secondary */
+  --ochre: #e0b57a;   /* amber details */
+  --rule: rgba(243, 236, 228, 0.14);
+  --rule-strong: #8a7663;
 
   --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -93,7 +93,7 @@ strong { font-weight: 600; }
 /* ---------- Nav ---------- */
 .nav {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(13, 34, 31, 0.85);
+  background: rgba(34, 23, 15, 0.85);
   backdrop-filter: saturate(140%) blur(10px);
   -webkit-backdrop-filter: saturate(140%) blur(10px);
   border-bottom: 1px solid var(--rule);
@@ -135,7 +135,7 @@ strong { font-weight: 600; }
 .lede strong { color: var(--ink); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 .availability { display: flex; align-items: baseline; gap: 10px; margin-top: 28px; font-size: 0.92rem; color: var(--muted); max-width: 54ch; }
-.dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ochre); box-shadow: 0 0 0 4px rgba(217, 163, 91, 0.25); transform: translateY(-1px); }
+.dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ochre); box-shadow: 0 0 0 4px rgba(224, 181, 122, 0.25); transform: translateY(-1px); }
 
 .hero-figure { margin: 0; position: relative; width: 100%; max-width: 400px; justify-self: end; }
 .hero-figure picture { aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--radius); background: var(--paper-2); }
@@ -197,7 +197,7 @@ strong { font-weight: 600; }
   transition: border-color 0.2s, box-shadow 0.2s;
 }
 .paper:hover { border-color: var(--rule-strong); box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.5); }
-.paper:target { border-color: var(--clay); box-shadow: 0 0 0 3px rgba(111, 207, 191, 0.25); }
+.paper:target { border-color: var(--clay); box-shadow: 0 0 0 3px rgba(224, 181, 122, 0.25); }
 .paper-head, .paper-body { display: flex; flex-direction: column; gap: 12px; }
 .paper-featured { border-top: 3px solid var(--clay); }
 .paper-featured h3 { font-size: clamp(1.45rem, 2.4vw, 1.95rem); }
@@ -273,7 +273,7 @@ strong { font-weight: 600; }
 
 .lightbox {
   width: min(1100px, 94vw); max-height: 92vh; padding: 0; border: 0; border-radius: var(--radius);
-  background: #071513; color: var(--ink); overflow: visible;
+  background: #120b07; color: var(--ink); overflow: visible;
 }
 .lightbox::backdrop { background: rgba(20, 18, 15, 0.82); }
 .lightbox figure { margin: 0; }
@@ -290,7 +290,7 @@ strong { font-weight: 600; }
 .lb-next { right: -22px; top: 40%; }
 
 /* ---------- Contact ---------- */
-.contact { background: #061210; color: var(--ink); padding-bottom: 0; }
+.contact { background: #140d08; color: var(--ink); padding-bottom: 0; }
 .contact .kicker { color: #e3b877; }
 .contact .section-intro { color: #c9d6d3; }
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 96px); align-items: end; }
@@ -393,11 +393,11 @@ main p a:not([class]), main li a:not([class]), main td a:not([class]) {
    diagonal sheen, a soft highlight that follows the pointer, and darker
    bevelled edges. Content panes are frosted glass laid on the mirror. */
 :root {
-  --mirror-1: #12302b;
-  --mirror-2: #0d221f;
-  --mirror-3: #091a17;
-  --glass: rgba(22, 54, 49, 0.62);
-  --glass-edge: rgba(238, 243, 239, 0.12);
+  --mirror-1: #2b1e14;
+  --mirror-2: #22170f;
+  --mirror-3: #170f0a;
+  --glass: rgba(51, 36, 26, 0.62);
+  --glass-edge: rgba(243, 236, 228, 0.12);
   --mx: 70%;
   --my: 18%;
 }
@@ -405,7 +405,7 @@ body { background: var(--mirror-2); }
 body::before {
   content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background:
-    radial-gradient(900px 640px at var(--mx) var(--my), rgba(111, 207, 191, 0.10), transparent 62%),
+    radial-gradient(900px 640px at var(--mx) var(--my), rgba(224, 181, 122, 0.10), transparent 62%),
     linear-gradient(112deg, transparent 18%, rgba(255, 255, 255, 0.035) 24%, transparent 31%,
       transparent 52%, rgba(255, 255, 255, 0.025) 56%, transparent 60%,
       transparent 78%, rgba(255, 255, 255, 0.03) 83%, transparent 88%),
@@ -413,22 +413,22 @@ body::before {
     linear-gradient(180deg, var(--mirror-1) 0%, var(--mirror-2) 46%, var(--mirror-3) 78%, var(--mirror-2) 100%);
 }
 
-.nav { background: rgba(13, 34, 31, 0.78); border-bottom-color: var(--glass-edge); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.3); }
+.nav { background: rgba(34, 23, 15, 0.78); border-bottom-color: var(--glass-edge); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.3); }
 .section-alt {
-  background: linear-gradient(180deg, rgba(111, 207, 191, 0.05), rgba(111, 207, 191, 0.015));
+  background: linear-gradient(180deg, rgba(224, 181, 122, 0.05), rgba(224, 181, 122, 0.015));
   border-top: 1px solid var(--glass-edge); border-bottom: 1px solid rgba(0, 0, 0, 0.3);
 }
 
 .note, .paper, .training-card, .hero-figure .hero-3d {
   background: var(--glass);
   border-color: var(--glass-edge);
-  box-shadow: inset 0 1px 0 rgba(238, 243, 239, 0.08), 0 18px 40px -24px rgba(0, 0, 0, 0.6);
+  box-shadow: inset 0 1px 0 rgba(243, 236, 228, 0.08), 0 18px 40px -24px rgba(0, 0, 0, 0.6);
   -webkit-backdrop-filter: blur(14px) saturate(115%);
   backdrop-filter: blur(14px) saturate(115%);
 }
-.paper:hover { border-color: rgba(111, 207, 191, 0.45); box-shadow: inset 0 1px 0 rgba(238, 243, 239, 0.1), 0 22px 46px -22px rgba(0, 0, 0, 0.7); }
+.paper:hover { border-color: rgba(224, 181, 122, 0.45); box-shadow: inset 0 1px 0 rgba(243, 236, 228, 0.1), 0 22px 46px -22px rgba(0, 0, 0, 0.7); }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .note, .paper, .training-card, .hero-figure .hero-3d { background: rgba(22, 54, 49, 0.95); }
+  .note, .paper, .training-card, .hero-figure .hero-3d { background: rgba(51, 36, 26, 0.95); }
 }
 
 /* The portrait stands on the mirror and reflects in it (Chromium/Safari; decorative only). */
@@ -442,11 +442,11 @@ body::before {
 .contact {
   background:
     linear-gradient(112deg, transparent 30%, rgba(255, 255, 255, 0.06) 38%, transparent 46%),
-    linear-gradient(170deg, #0a1c19 0%, #061210 58%, #0a1a17 100%);
+    linear-gradient(170deg, #1c130c 0%, #110a06 58%, #1a110b 100%);
 }
 
 @media (max-width: 1020px) {
-  .nav-links { background: rgba(13, 34, 31, 0.97); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  .nav-links { background: rgba(34, 23, 15, 0.97); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 }
 @media print {
   body::before { display: none; }

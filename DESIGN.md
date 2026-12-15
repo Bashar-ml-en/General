@@ -131,7 +131,10 @@ over shadows), Al Jazeera (accent as marker with one meaning; flat, ruled surfac
 
 ## 2. Color palette & roles
 
-**Current theme, "Dark green with glowing orbit" (owner request, 2026-12-15).** Supersedes the ivory palette below (kept as history). Tokens are inverted, names unchanged: paper #0d221f (canvas), paper-2 #12302b, card #163631, ink #eef3ef (text), ink-2 #c9d6d1, muted #9fb3ad, clay #6fcfbf (light teal accent), clay-soft #8fdccf, ledger #e3b877 (light ochre), ochre #d9a35b, rule-strong #6b8a83. Every text pair is ≥5.9:1, and dark text on the accent fills ≥8.9:1. The orbit field draws glowing mint and amber points with additive blending. Contact band #061210. Print falls back to black on white with the dark teal accent.
+
+**Current theme, "Espresso with amber glow" (owner choice, 2026-12-15).** Supersedes the dark green theme below. paper #22170f, paper-2 #2b1e14, card #33241a, ink #f3ece4, ink-2 #d8ccbf, muted #b3a596, clay #e0b57a (amber accent), clay-soft #ecc896, ledger #d99a7a (terracotta), ochre #e0b57a, rule-strong #8a7663, contact #140d08. Text pairs ≥6.2:1; dark text on accent fills ≥7.4:1. Orbit dots glow #ffcf8a and #ffe2b0.
+
+**Earlier theme, "Dark green with glowing orbit" (owner request, 2026-12-15).** Supersedes the ivory palette below (kept as history). Tokens are inverted, names unchanged: paper #0d221f (canvas), paper-2 #12302b, card #163631, ink #eef3ef (text), ink-2 #c9d6d1, muted #9fb3ad, clay #6fcfbf (light teal accent), clay-soft #8fdccf, ledger #e3b877 (light ochre), ochre #d9a35b, rule-strong #6b8a83. Every text pair is ≥5.9:1, and dark text on the accent fills ≥8.9:1. The orbit field draws glowing mint and amber points with additive blending. Contact band #061210. Print falls back to black on white with the dark teal accent.
 
 **Earlier palette, "Ivory and deep teal" (owner choice, 2026-12-15).** Supersedes the register and mirror colours below, which are kept as history. Token names stay the same so components need no change: `clay` now holds the teal accent and `ledger` the dark ochre.
 
