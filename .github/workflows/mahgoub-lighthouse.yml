@@ -1,0 +1,29 @@
+name: Mahgoub portfolio — build & Lighthouse
+
+on:
+  push:
+    branches: [Mahgoub-branch]
+  pull_request:
+    branches: [Mahgoub-branch]
+
+permissions:
+  contents: read
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Privacy gate (no ID numbers in built output)
+        run: |
+          if grep -rIEl 'P0[0-9]{7}|[0-9]{6}-[0-9]{2}-[0-9]{4}' dist src; then
+            echo "::error::Possible ID number found in the site output"; exit 1
+          fi
+      - name: Lighthouse CI
+        run: npx --yes @lhci/cli@0.14.x autorun
