@@ -17,13 +17,6 @@ export const person = {
   university: 'Albukhary International University',
 };
 
-export const stats = [
-  { value: '4', label: 'Papers & preprints' },
-  { value: '7×', label: "Dean's List, AIU" },
-  { value: 'RM 11,000', label: 'Social business seed grant' },
-  { value: '2', label: 'Open University courses' },
-];
-
 export const agenda = [
   {
     n: '01',

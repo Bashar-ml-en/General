@@ -6,7 +6,6 @@ export default function Contact() {
     <section className="section contact" id="contact" aria-labelledby="contact-title">
       <div className="wrap contact-grid">
         <div>
-          <p className="kicker">Contact</p>
           <h2 id="contact-title">Supervision, fellowships, collaboration</h2>
           <p className="section-intro">
             I welcome conversations about graduate study in sociology and anthropology, research on Sudan and the

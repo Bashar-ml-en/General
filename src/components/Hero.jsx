@@ -1,4 +1,4 @@
-import { person, stats, papers } from '../data.js';
+import { person, papers } from '../data.js';
 import Picture from './Picture.jsx';
 import { ArrowRight, Download } from './Icons.jsx';
 
@@ -50,14 +50,19 @@ export default function Hero() {
         </figure>
       </div>
       <div className="wrap">
-        <dl className="stats">
-          {stats.map((s) => (
-            <div key={s.label}>
-              <dt>{s.label}</dt>
-              <dd>{s.value}</dd>
-            </div>
-          ))}
-        </dl>
+        <aside className="cite-slip" aria-label="Flagship paper">
+          <p className="cite-meta">
+            {flagship.status} · {flagship.venue} · {flagship.year} · {flagship.role}
+          </p>
+          <p className="cite-title">
+            <a href={`#paper-${flagship.slug}`}>{flagship.title}</a>
+          </p>
+          <p className="cite-doi">
+            <a href={`https://doi.org/${flagship.doi}`} rel="noopener">
+              doi.org/{flagship.doi}
+            </a>
+          </p>
+        </aside>
       </div>
     </section>
   );

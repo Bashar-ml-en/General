@@ -5,7 +5,6 @@ export default function Agenda() {
     <section className="section" id="agenda" aria-labelledby="agenda-title">
       <div className="wrap">
         <header className="section-head">
-          <p className="kicker">Research agenda</p>
           <h2 id="agenda-title">Three questions I keep returning to</h2>
         </header>
         <ol className="agenda">

@@ -5,7 +5,6 @@ export default function Experience() {
     <section className="section" id="experience" aria-labelledby="experience-title">
       <div className="wrap">
         <header className="section-head">
-          <p className="kicker">Practice</p>
           <h2 id="experience-title">Experience</h2>
         </header>
         <div className="exp-grid">

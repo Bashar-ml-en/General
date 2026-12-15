@@ -84,7 +84,6 @@ export default function Publications() {
     <section className="section section-alt" id="research" aria-labelledby="research-title">
       <div className="wrap">
         <header className="section-head">
-          <p className="kicker">Publications &amp; preprints</p>
           <h2 id="research-title">Research</h2>
           <p className="section-intro">
             Each entry is labelled with its status as published: working paper, research report, preprint under

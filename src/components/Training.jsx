@@ -6,7 +6,6 @@ export default function Training() {
     <section className="section section-alt" id="training" aria-labelledby="training-title">
       <div className="wrap">
         <header className="section-head">
-          <p className="kicker">Training</p>
           <h2 id="training-title">Social science training</h2>
           <p className="section-intro">Statements of participation from The Open University (OpenLearn, UK).</p>
         </header>

@@ -30,7 +30,6 @@ export default function Recognition() {
     <section className="section" id="recognition" aria-labelledby="recognition-title">
       <div className="wrap">
         <header className="section-head">
-          <p className="kicker">Awards &amp; service</p>
           <h2 id="recognition-title">Recognition</h2>
         </header>
         <ul className="gallery">
